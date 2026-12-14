@@ -1,0 +1,11 @@
+[Bb]uilds/
+[Oo]bj/
+[Bb]in/
+.vs/
+*.csproj
+*.sln
+*.user
+buildlogtep.json
+*.meta
+.DS_Store
+Thumbs.db

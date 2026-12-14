@@ -1,0 +1,29 @@
+{
+    "guid": "a2ad104077194f6f89b3adea0d093d6c",
+    "name": "ChatTweaks",
+    "version": "1.0.0",
+    "displayName": "Chat Tweaks",
+    "skipSafetyChecks": false,
+    "disableScripts": false,
+    "accessesExtraAssemblies": true,
+    "disableHarmonyPatching": false,
+    "requiredOn": 1,
+    "files": [
+        {
+            "path": "Scripts/ChatTweaksMod.cs"
+        },
+        {
+            "path": "Scripts/WordNavigation.cs"
+        },
+        {
+            "path": "Scripts/TextSelectionController.cs"
+        },
+        {
+            "path": "Scripts/Patches/TypingInputPatch.cs"
+        },
+        {
+            "path": "Scripts/Patches/InputFieldPatches.cs"
+        }
+    ],
+    "dependencies": []
+}

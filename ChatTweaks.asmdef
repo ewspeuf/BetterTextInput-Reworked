@@ -1,0 +1,26 @@
+{
+    "name": "ChatTweaks",
+    "rootNamespace": "ChatTweaks",
+    "references": [
+        "PugMod.SDK"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "0Harmony.dll",
+        "MonoMod.RuntimeDetour.dll",
+        "MonoMod.Utils.dll",
+        "Pug.Base.dll",
+        "Pug.Other.dll",
+        "Pug.UnityExtensions.dll",
+        "PugMod.Integration.dll",
+        "PugMod.Platform.dll",
+        "PugMod.SDK.Runtime.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,29 @@
+Fixes dropped characters when typing fast in Core Keeper and adds smooth, familiar text editing to chat and menu text boxes.
+
+[h2]What It Does[/h2]
+[list]
+[*] Fixes missed keys when typing quickly or hitting Backspace/Arrows.
+[*] Adds a visible blinking cursor to the chat box.
+[*] Keeps your normal mouse pointer active while chatting instead of weapon reticles.
+[*] Lets you close chat instantly when you need to react fast.
+[/list]
+
+[h2]Controls[/h2]
+[list]
+[*] [b]Click & Drag / Double-Click:[/b] Select text or words with the mouse cursor.
+[*] [b]Shift + Left / Right Arrow:[/b] Select text with the keyboard.
+[*] [b]Ctrl + C / Ctrl + V / Ctrl + X:[/b] Copy, paste, and cut.
+[*] [b]Ctrl + Left / Right:[/b] Jump between words.
+[*] [b]Ctrl + Backspace / Ctrl + Delete:[/b] Delete whole words.
+[*] [b]Home / End:[/b] Jump to start or end.
+[*] [b]Right-Click:[/b] Close chat immediately.
+[/list]
+
+[h2]Notes[/h2]
+[list]
+[*] Works on Windows and Linux.
+[*] Does not support IME languages (Korean, Japanese, Chinese).
+[*] Do not use alongside BetterTextInput mods (DongDool or Updated versions).
+[/list]
+
+Issues & Feedback: https://github.com/ewspeuf/Chat-Tweaks
